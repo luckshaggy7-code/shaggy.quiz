@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Qui es-tu dans les amis de Shaggy ? 😂</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 30px;
+      background-color: #f9f9f9;
+    }
+    h1 {
+      color: #333;
+    }
+    button {
+      margin: 8px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    #resultat {
+      margin-top: 20px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Qui es-tu dans les amis de Shaggy ? 😎</h1>
+
+  <div id="quiz">
+    <p>Comment vous vous êtes connus ?</p>
+    <button onclick="freefire()">Free Fire 🔥</button>
+    <button onclick="pes()">PES ⚽</button>
+    <button onclick="groupe()">Groupe 🌐</button>
+  </div>
+
+  <h2 id="resultat"></h2>
+
+  <script>
+    function freefire() {
+      document.getElementById("quiz").innerHTML = `
+        <p>Vous habitez près ?</p>
+        <button onclick="aly()">Oui</button>
+        <button onclick="leeking()">Non</button>
+      `;
+    }
+
+    function aly() {
+      document.getElementById("resultat").innerText = "🔥 C’est Aly";
+    }
+
+    function leeking() {
+      document.getElementById("resultat").innerText = "😎 C’est Leeking";
+    }
+
+    function pes() {
+      document.getElementById("quiz").innerHTML = `
+        <p>Il a une PS5 ?</p>
+        <button onclick="babas()">Oui</button>
+        <button onclick="baloo()">Non</button>
+      `;
+    }
+
+    function babas() {
+      document.getElementById("resultat").innerText = "💀 C’est Babas";
+    }
+
+    function baloo() {
+      document.getElementById("resultat").innerText = "😂 C’est Baloo";
+    }
+
+    function groupe() {
+      document.getElementById("resultat").innerText = "📱 C’est Josma";
+    }
+  </script>
+
+</body>
+</html>
